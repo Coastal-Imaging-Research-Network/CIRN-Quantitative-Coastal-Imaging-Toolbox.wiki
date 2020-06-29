@@ -153,8 +153,7 @@
    _Variable_ | _Description_
    -----------|---------------
    extrinsicsInitialGuess|A [1x6] vector of the initial guess of extrinsics, the EO solution, for the corresponding camera image.   Extrinsics is formatted as [ x y z azimuth tilt swing] where xyz correspond to the same  world coordinate system as gcps entered in gcpXyzPath in Section 3. Azimuth, tilt and swing should be in radians. For UAS, this information can be estimated from the autopilot. For fixed camera stations it is suggested you survey in the location of the cameras. Further descriptions of the extrinsics vector and world coordinate systems can be found in Section 6. 
-   extrinsicsKnownsFlag|Enter the number of knowns, or what you would like fixed in your EO
-solution. 1 represents fixed where 0 represents floating (solvable) for each value in extrinsics. Review [4] for a discussion of which extrinsics may float relative to the number of GCPs and the effect on rectification accuracy.
+   extrinsicsKnownsFlag|Enter the number of knowns, or what you would like fixed in your EO solution. 1 represents fixed where 0 represents floating (solvable) for each value in extrinsics. Review [4] for a discussion of which extrinsics may float relative to the number of GCPs and the effect on rectification accuracy.
 
    ### _Output:_
 
