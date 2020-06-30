@@ -1,10 +1,10 @@
 [CIRN - Introduction to Quantitative Coastal Imaging Toolbox](https://github.com/Coastal-Imaging-Research-Network/CIRN-Introduction-to-Quantitative-Coastal-Imaging-Toolbox/wiki)
 
->[Purpose](https://github.com/Coastal-Imaging-Research-Network/CIRN-Introduction-to-Quantitative-Coastal-Imaging-Toolbox/wiki/1.-Purpose)
+>[1. Purpose](https://github.com/Coastal-Imaging-Research-Network/CIRN-Introduction-to-Quantitative-Coastal-Imaging-Toolbox/wiki/1.-Purpose)
 
->[Workflow](https://github.com/Coastal-Imaging-Research-Network/CIRN-Introduction-to-Quantitative-Coastal-Imaging-Toolbox/wiki/2.-Workflow)
+>[2. Workflow](https://github.com/Coastal-Imaging-Research-Network/CIRN-Introduction-to-Quantitative-Coastal-Imaging-Toolbox/wiki/2.-Workflow)
 
->[Script Descriptions](https://github.com/Coastal-Imaging-Research-Network/CIRN-Introduction-to-Quantitative-Coastal-Imaging-Toolbox/wiki/3.-Script-Descriptions)
+>[3. Script Descriptions](https://github.com/Coastal-Imaging-Research-Network/CIRN-Introduction-to-Quantitative-Coastal-Imaging-Toolbox/wiki/3.-Script-Descriptions)
 
 >>[A0_movie2frames](https://github.com/Coastal-Imaging-Research-Network/CIRN-Introduction-to-Quantitative-Coastal-Imaging-Toolbox/wiki/3.-Script-Descriptions:-A0_movie2frames)
 >>[A_formatIntrinsics](https://github.com/Coastal-Imaging-Research-Network/CIRN-Introduction-to-Quantitative-Coastal-Imaging-Toolbox/wiki/3.-Script-Descriptions:-A_formatIntrinsics)
@@ -16,8 +16,8 @@
 >>[G1_imageProducts](https://github.com/Coastal-Imaging-Research-Network/CIRN-Introduction-to-Quantitative-Coastal-Imaging-Toolbox/wiki/3.-Script-Descriptions:-G1_imageProducts)
 >>[G2_pixelInstruments](https://github.com/Coastal-Imaging-Research-Network/CIRN-Introduction-to-Quantitative-Coastal-Imaging-Toolbox/wiki/3.-Script-Descriptions:-G2_pixelInstruments)
 
->[Sub-Function Descriptions](https://github.com/Coastal-Imaging-Research-Network/CIRN-Introduction-to-Quantitative-Coastal-Imaging-Toolbox/wiki/4.-Sub-Function-Descriptions)
+>[4. Sub-Function Descriptions](https://github.com/Coastal-Imaging-Research-Network/CIRN-Introduction-to-Quantitative-Coastal-Imaging-Toolbox/wiki/4.-Sub-Function-Descriptions)
 
->[Equation and Coordinate System Definitions](https://github.com/Coastal-Imaging-Research-Network/CIRN-Introduction-to-Quantitative-Coastal-Imaging-Toolbox/wiki/5.-Equation-and-Coordinate-System-Definitions)
+>[5. Equation and Coordinate System Definitions](https://github.com/Coastal-Imaging-Research-Network/CIRN-Introduction-to-Quantitative-Coastal-Imaging-Toolbox/wiki/5.-Equation-and-Coordinate-System-Definitions)
 
->[References](https://github.com/Coastal-Imaging-Research-Network/CIRN-Introduction-to-Quantitative-Coastal-Imaging-Toolbox/wiki/6.-References)
+>[6. References](https://github.com/Coastal-Imaging-Research-Network/CIRN-Introduction-to-Quantitative-Coastal-Imaging-Toolbox/wiki/6.-References)
